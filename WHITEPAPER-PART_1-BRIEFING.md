@@ -1,7 +1,7 @@
 # SOVEREIGN CIVIC EMAIL (S.C.E.) — WHITE PAPER PART I: EXECUTIVE BRIEFING & ARCHITECTURAL FOUNDATION
 
 **Published by:** **AMERICANS' SOVEREIGNTY PARTY**  
-**Document:** Part I of III (*Part I: Executive Briefing* → *Part II: Technical & Operational Blueprint* → *Part III: Model Act of CONGRESS*)  
+**Document:** Part I of III (**Part I: Executive Briefing** → [*Part II: Technical & Operational Blueprint*](WHITEPAPER-PART_2-BLUEPRINT.md) → *Part III: Model Act of CONGRESS — In Progress*)  
 **Date:** `2026_12_21`  
 **Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md)
 
@@ -124,7 +124,7 @@ Clicking **NO** on Day 6 writes straight onto the public record under that share
 ## 7. ROADMAP: PARTS II & III
 
 This **Part I Briefing** locks the operational problem, constitutional standing, four-step mechanics, unified clock, lightweight ledger rules, and two-stage funding track. Two follow-on documents will complete the Master Package inside this repository:
-- **Part II — Technical & Operational Blueprint (`WHITEPAPER-PART_2-BLUEPRINT.md`):** Detailed Markdown schemas, dual-split shared Message ID and cryptographic hash specification, native dock open-logging protocol, **REDACTION MODE** engine (including derivative name/title expansion and inbound agency reply redaction), liveness-based lost-device account recovery preserving permanent **SENT BOX** history, lightweight node and off-chain attachment storage rules, **S.C.E. OPERATIONS AUTHORITY** forward-only manual, and dossier aggregation architecture.
+- [**Part II — Technical & Operational Blueprint (`WHITEPAPER-PART_2-BLUEPRINT.md`)**](WHITEPAPER-PART_2-BLUEPRINT.md): Detailed Markdown schemas, dual-split shared Message ID and cryptographic hash specification, native dock open-logging protocol, **REDACTION MODE** engine (including derivative name/title expansion and inbound agency reply redaction), liveness-based lost-device account recovery preserving permanent **SENT BOX** history, lightweight node and off-chain attachment storage rules, **S.C.E. OPERATIONS AUTHORITY** forward-only manual, and dossier aggregation architecture.
 - **Part III — Statutory Model Act (`WHITEPAPER-PART_3-MODEL_ACT.md`):** Ready-to-introduce federal statutory text (*The Sovereign Civic Email & Government Accountability Act*) establishing the national utility, Spending Clause conditions, mandatory 5-business-day SLAs, contractor accountability rules, and statutory clawback enforcement provisions.
 
 ---
@@ -135,9 +135,9 @@ This **Part I Briefing** locks the operational problem, constitutional standing,
 
 **AMERICANS' SOVEREIGNTY PARTY** is a free collective of sovereign **AMERICANS** acting in their inherent sovereign capacity—the exact same sovereign authority behind every vote—independent of state charter, agency permission, or partisan politics. **SOVEREIGN CIVIC EMAIL (S.C.E.)** has nothing to do with politics, partisan theater, or empty promises; it is a functional, real-world operational architecture engineered to take care of business, end bureaucratic evasion, and measurably improve the lives of **AMERICANS**.
 
-By publishing this **Part I Briefing** on **GITHUB**, **AMERICANS' SOVEREIGNTY PARTY** claims original authorship, first-in-time public standing, and constitutional right under the **UNITED STATES CONSTITUTION** (First Amendment right to petition for redress of grievances, due process, and common-law fiduciary accountability) for the **SOVEREIGN CIVIC EMAIL (S.C.E.)** framework and **SOVEREIGN CIVIC EMAIL PUBLIC-PURPOSE TRUST**. Every government office—municipal, city, county, state, and federal—that collects tax dollars from **AMERICANS** is bound to answer **AMERICANS** on the record, on time, and under public metrics. **AMERICANS** who reject legacy party games and want real-world construction over politics are invited to step in through **GITHUB DISCUSSIONS**, **GITHUB ISSUES**, and direct pull requests to build this collective and push **S.C.E.** forward from the ground up.
+By publishing this **Part I Briefing** on **GITHUB**, **AMERICANS' SOVEREIGNTY PARTY** claims original authorship, first-in-time public standing, and constitutional right under the **UNITED STATES CONSTITUTION** (First Amendment right to petition for redress of grievances, due process, and common-law fiduciary accountability) for the **SOVEREIGN CIVIC EMAIL (S.C.E.)** framework and **SOVEREIGN CIVIC EMAIL PUBLIC-PURPOSE TRUST**. Every government office—municipal, city, county, state, and federal—that collects tax dollars from **AMERICANS** is bound to answer **AMERICANS** on the record, on time, and under public metrics. **AMERICANS** who reject legacy party games and want real-world construction over politics are invited to step in through [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions), [**GITHUB ISSUES**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/issues), and direct pull requests to build this collective and push **S.C.E.** forward from the ground up.
 
 **Signed:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Date:** `2026_12_21`  
 **Private Authorship Commitment (SHA-256):** `A040082A4BCBDB638FA748079F4C00931B628A45AB99DA124F33FF2D29180BCA`  
-**Direct Contact:** `sce.decathlon008@passinbox.com` | Public Collaboration: **GITHUB DISCUSSIONS**
+**Direct Contact:** `sce.decathlon008@passinbox.com` | Public Collaboration: [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions)

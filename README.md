@@ -4,13 +4,13 @@
 **Published by:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Date:** `2026_12_21`
 
-> **Full White Paper:** Read [**WHITEPAPER — PART I: EXECUTIVE BRIEFING & ARCHITECTURAL FOUNDATION**](WHITEPAPER-PART_1-BRIEFING.md) *(Parts II & III follow in this repository; a combined downloadable master PDF compiles upon completion of Parts I–III).*
+> **Full White Paper:** Read [**PART I: EXECUTIVE BRIEFING & ARCHITECTURAL FOUNDATION**](WHITEPAPER-PART_1-BRIEFING.md) | [**PART II: TECHNICAL & OPERATIONAL BLUEPRINT**](WHITEPAPER-PART_2-BLUEPRINT.md) | *PART III: MODEL ACT OF CONGRESS (In Progress — combined downloadable master PDF compiles upon completion of Parts I–III).*
 
 ---
 
 ## STATEMENT OF INTENT & REAL-WORLD FEASIBILITY
 
-Below is the complete macro architecture for **SOVEREIGN CIVIC EMAIL (S.C.E.)**—structured, clear, and ready to be pushed forward to lawmakers and **AMERICANS** nationwide. Constructive feedback, technical critique, and direct build contributions are actively invited through **GITHUB DISCUSSIONS**, **GITHUB ISSUES**, and pull requests.
+Below is the complete macro architecture for **SOVEREIGN CIVIC EMAIL (S.C.E.)**—structured, clear, and ready to be pushed forward to lawmakers and **AMERICANS** nationwide. Constructive feedback, technical critique, and direct build contributions are actively invited through [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions), [**GITHUB ISSUES**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/issues), and pull requests.
 
 There is zero hesitation about moving this architecture forward right now. Taking any national utility from Ground Zero to full implementation naturally requires back-and-forth refinement, operational tuning, and real-world iteration along the way; waiting for imagined perfection before starting is an excuse to do nothing. Ignore shallow naysayers obsessed with reciting what *"cannot be done."* **100% of the functionality inside S.C.E.**—identity verification, web portals, opaque handles, highlight-to-redact toggles, native server-logged open timestamps, alphabetical drop-down routing, plain-text Markdown files, distributed ledgers, ticket SLAs, and remote case processing—is proven, off-the-shelf technology already running on websites millions of times over every single day. Nothing new under the sun has to be invented. Anything this straightforward can be built and deployed whenever a willful group of **AMERICANS** decides to get it done.
 
@@ -64,9 +64,9 @@ Government offices at every level—municipal, city, county, state, and federal�
 
 Millions of **AMERICANS** reject both legacy parties. **AMERICANS' SOVEREIGNTY PARTY** is not a state-chartered bureaucracy and does not play partisan politics; it is an open grassroots build started directly on **GITHUB** around real-world operational construction—starting with **SOVEREIGN CIVIC EMAIL (S.C.E.)** as proof of work.
 
-- **Read the Deep Dive:** [**WHITEPAPER — PART I: EXECUTIVE BRIEFING & ARCHITECTURAL FOUNDATION**](WHITEPAPER-PART_1-BRIEFING.md)
-- **Discuss & Critique:** Open or join threads in **GITHUB DISCUSSIONS**.
-- **Spot Gaps & Propose Fixes:** File structured tickets in **GITHUB ISSUES**.
+- **Read the Deep Dive:** [**WHITEPAPER — PART I: EXECUTIVE BRIEFING & ARCHITECTURAL FOUNDATION**](WHITEPAPER-PART_1-BRIEFING.md) | [**WHITEPAPER — PART II: TECHNICAL & OPERATIONAL BLUEPRINT**](WHITEPAPER-PART_2-BLUEPRINT.md) | *PART III: MODEL ACT OF CONGRESS (In Progress)*
+- **Discuss & Critique:** Open or join threads in [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions).
+- **Spot Gaps & Propose Fixes:** File structured tickets in [**GITHUB ISSUES**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/issues).
 - **Build & Contribute:** Submit pull requests covering technical specs, Markdown schemas, redaction tools, cryptographic anchoring, and statutory model language.
 - **Push It Nationwide:** Share this public repository link with **AMERICANS** in every congressional district so **AMERICANS** inside every zip code force local, state, and federal representatives onto the record.
 
@@ -78,9 +78,9 @@ Millions of **AMERICANS** reject both legacy parties. **AMERICANS' SOVEREIGNTY P
 
 **AMERICANS' SOVEREIGNTY PARTY** is a free collective of sovereign **AMERICANS** acting in their inherent sovereign capacity—the exact same sovereign authority behind every vote—independent of state charter, agency permission, or partisan politics. **SOVEREIGN CIVIC EMAIL (S.C.E.)** has nothing to do with politics, partisan theater, or empty promises; it is a functional, real-world operational architecture engineered to take care of business, end bureaucratic evasion, and measurably improve the lives of **AMERICANS**.
 
-By publishing this architecture on **GITHUB**, **AMERICANS' SOVEREIGNTY PARTY** claims original authorship, first-in-time public standing, and constitutional right under the **UNITED STATES CONSTITUTION** (First Amendment right to petition for redress of grievances, due process, and common-law fiduciary accountability) for the **SOVEREIGN CIVIC EMAIL (S.C.E.)** framework and **SOVEREIGN CIVIC EMAIL PUBLIC-PURPOSE TRUST**. Every government office—municipal, city, county, state, and federal—that collects tax dollars from **AMERICANS** is bound to answer **AMERICANS** on the record, on time, and under public metrics. **AMERICANS** who reject legacy party games and want real-world construction over politics are invited to step in through **GITHUB DISCUSSIONS**, **GITHUB ISSUES**, and direct pull requests to build this collective and push **S.C.E.** forward from the ground up.
+By publishing this architecture on **GITHUB**, **AMERICANS' SOVEREIGNTY PARTY** claims original authorship, first-in-time public standing, and constitutional right under the **UNITED STATES CONSTITUTION** (First Amendment right to petition for redress of grievances, due process, and common-law fiduciary accountability) for the **SOVEREIGN CIVIC EMAIL (S.C.E.)** framework and **SOVEREIGN CIVIC EMAIL PUBLIC-PURPOSE TRUST**. Every government office—municipal, city, county, state, and federal—that collects tax dollars from **AMERICANS** is bound to answer **AMERICANS** on the record, on time, and under public metrics. **AMERICANS** who reject legacy party games and want real-world construction over politics are invited to step in through [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions), [**GITHUB ISSUES**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/issues), and direct pull requests to build this collective and push **S.C.E.** forward from the ground up.
 
 **Signed:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Date:** `2026_12_21`  
 **Private Authorship Commitment (SHA-256):** `A040082A4BCBDB638FA748079F4C00931B628A45AB99DA124F33FF2D29180BCA`  
-**Direct Contact:** `sce.decathlon008@passinbox.com` | Public Collaboration: **GITHUB DISCUSSIONS**
+**Direct Contact:** `sce.decathlon008@passinbox.com` | Public Collaboration: [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions)

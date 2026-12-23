@@ -3,7 +3,7 @@
 **Published by:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Document:** Part III of III ([*Part I: Executive Briefing*](WHITEPAPER-PART_1-BRIEFING.md) → [*Part II: Technical & Operational Blueprint*](WHITEPAPER-PART_2-BLUEPRINT.md) → **Part III: Model Act of CONGRESS**)  
 **Date:** `2026_12_21`  
-**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md)
+**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md) | [**Master PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**Audio Edition**](https://americans-sovereignty-party.github.io/sovereign-civic-email/) | [**Cast Your Public Vote**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions) | [**SHA-256 Manifest (`HASHES.md`)**](HASHES.md)
 
 ---
 
@@ -111,9 +111,10 @@ Every **S.C.E.** shared Message ID, Day 0 dock timestamp, unredacted original **
 ### SECTION 502. FULL-UTILITY SWAPPABLE WALK-IN ACCESS & PERMANENT LIVENESS RECOVERY
 1. **Swappable Low-Friction Venues:** Standalone **S.C.E.** terminals shall be deployed across swappable public and private host venues (**PUBLIC LIBRARIES**, **UNIVERSITIES**, **DMV**, **USPS** lobbies, participating private retail shops, or pop-up booths) and are **explicitly prohibited from being restricted to courthouses** or metal-detector security gauntlets. Walk-in terminals shall provide full ongoing send, read, Day 6 verification, and court-ready **Markdown (`.md`)** receipt printout capability at zero charge.
 2. **Permanent Unbreakable Access:** Lost-device or forgotten-password recovery shall re-run the exact same liveness and identity verification check (from home or any walk-in terminal) so **AMERICANS** retain permanent, unbreakable access to their complete **SENT BOX** history without ever needing a fixed home address.
+3. **Optional Laminated S.C.E. Civic Card:** **S.C.E. OPERATIONS AUTHORITY** shall make available an optional laminated physical wallet card displaying strictly the holder's randomized opaque **S.C.E.** handle and scannable QR code (**zero SSN and zero home address** printed on the card) to accelerate walk-in terminal logins for mobile **AMERICANS**.
 
-### SECTION 503. OPAQUE HANDLES, LIGHTWEIGHT BLOCKCHAIN & DUAL-SPLIT DERIVATIVE REDACTION
-1. **Opaque Public Handles:** Public records shall display only a non-identifying civic handle (conceptual structure `A-001-AA-0001@[domain]`, production domain established upon Stage 2 deployment), never legal names or partial **SSN**s.
+### SECTION 503. RANDOMIZED OPAQUE HANDLES, LIGHTWEIGHT BLOCKCHAIN & DUAL-SPLIT DERIVATIVE REDACTION
+1. **Cryptographically Randomized Opaque Public Handles:** Public records shall display strictly a cryptographically randomized, non-sequential opaque civic handle (conceptual structure `SCE-7K9M-2P4X-9Q1W@[domain]`, production domain established upon Stage 2 deployment)—never sequential numbering, legal names, or partial **SSN**s—to prevent handle enumeration, fabrication, or impersonation, with instant duplicate-registration security alerting.
 2. **Lightweight On-Chain Ledger & Off-Chain Attachments:** Distributed home nodes operated by **AMERICANS** shall store only lightweight hashes, timestamps, native open counts, SLA status, and plain-text **Markdown (`.md`)** text on-chain; larger binary attachments shall reside off-chain in distributed content-addressed storage permanently anchored by **SHA-256** hash under per-**SSN** fair-use rate limits.
 3. **Outbound & Inbound Automatic Derivative Redaction:** **AMERICANS** shall hold a one-click personal **REDACTION LIST** backed by an engine that automatically masks all partial name components, honorific/title variants (such as *Mr. Smith*, *Smith*, and *J. Smith* for *John Joseph Smith Jr.* using title- and boundary-aware matching to avoid blanking unrelated common English words), initials, and **SSN** formatting variants. Confirming the pre-send preview commits **one shared Message ID** linking the unredacted original's **SHA-256** hash to the public redacted copy—and the **S.C.E.** dock shall automatically run that exact expanded **REDACTION LIST** across the public copy of **every incoming agency reply** before posting it to the public ledger.
 

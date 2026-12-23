@@ -3,7 +3,7 @@
 **Published by:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Document:** Part II of III ([*Part I: Executive Briefing*](WHITEPAPER-PART_1-BRIEFING.md) → **Part II: Technical & Operational Blueprint** → [*Part III: Model Act of CONGRESS*](WHITEPAPER-PART_3-MODEL_ACT.md))  
 **Date:** `2026_12_21`  
-**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md) | [**Master PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**Audio Edition**](https://americans-sovereignty-party.github.io/sovereign-civic-email/) | [**Cast Your Public Vote**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions) | [**SHA-256 Manifest (`HASHES.md`)**](HASHES.md)
+**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md) | [**Master PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**Audio Edition**](https://americans-sovereignty-party.github.io/sovereign-civic-email/) | [**Cast Your Public Vote**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions/2) | [**SHA-256 Manifest (`HASHES.md`)**](HASHES.md)
 
 ---
 

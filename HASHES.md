@@ -2,7 +2,7 @@
 
 **Published by:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Manifest Date:** `2026_12_23`  
-**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md) | [**Cast Your Public Vote**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions) | [**Audio Edition**](https://americans-sovereignty-party.github.io/sovereign-civic-email/)
+**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md) | [**Cast Your Public Vote**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions/2) | [**Audio Edition**](https://americans-sovereignty-party.github.io/sovereign-civic-email/)
 
 ---
 
@@ -18,23 +18,23 @@
 Every file below can be verified independently on Windows PowerShell via `Get-FileHash <filename> -Algorithm SHA256` or on Linux/macOS via `sha256sum <filename>`. Stamping this single `HASHES.md` file on **OPENTIMESTAMPS** cryptographically timestamps every deliverable listed below simultaneously.
 
 1. **`README.md`** — Repository front door & macro architecture overview
-   1. **SHA-256:** `7A5B344CA82D29930BC411741354603AAF4C32597C20792852941F9E1A0B7CA3`
-   2. **Size:** `20,220` bytes
+   1. **SHA-256:** `25C8359D5313B2E6F31A9141EE31AF47DFA3C59D5AFDE37DA531C16F32D14A50`
+   2. **Size:** `20,235` bytes
 2. **`WHITEPAPER-PART_1-BRIEFING.md`** — White Paper Part I — Executive Briefing & Architectural Foundation
-   1. **SHA-256:** `06A80468477E77160800626A9CCE71CC2C34C2A162A0EFB09B59BC2D35737B28`
-   2. **Size:** `28,602` bytes
+   1. **SHA-256:** `297CD326832247FAC745C5EBBB9417C08FB85CA35FC6DD95F16C4DB487F60C4B`
+   2. **Size:** `28,604` bytes
 3. **`WHITEPAPER-PART_2-BLUEPRINT.md`** — White Paper Part II — Technical & Operational Blueprint
-   1. **SHA-256:** `0DE638264607C1929F93CAC05D33CA496D5FDE5F8D4E31569E3BFEED075A1EA1`
-   2. **Size:** `20,820` bytes
+   1. **SHA-256:** `4B204B28BE9BA7D3EE0D1826746AB82CF7FD1AED33ED2227AB69263D0E1438A5`
+   2. **Size:** `20,822` bytes
 4. **`WHITEPAPER-PART_3-MODEL_ACT.md`** — White Paper Part III — Model Act of CONGRESS
-   1. **SHA-256:** `89E296E02C34CAF6E25A794FB6EECB01F0EC941E23CFA39AB6FD09E9610A0313`
-   2. **Size:** `24,789` bytes
+   1. **SHA-256:** `BB2BE38320FBC775167E36566F25CA7C9B96373697EAC5F18534C8E9088ABE0F`
+   2. **Size:** `24,791` bytes
 5. **`SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf`** — Compiled 3-Part Master White Paper (metadata-stripped PDF)
-   1. **SHA-256:** `09977C841633662C0742CCA011EE8C4551F097795EE8F73976EBDA5FA32139F4`
-   2. **Size:** `630,622` bytes
+   1. **SHA-256:** `FEBE18F179E3C6A49FE5AFD6F89383403EDEC1DCC9529F770EF7F577BC6B8CE8`
+   2. **Size:** `630,642` bytes
 6. **`index.html`** — One-click GITHUB PAGES audio player & master release landing page
-   1. **SHA-256:** `C5504A8A6943FEED47A01DF8C8738BC9609C6D1BC66D136D47AB8CA2B4114868`
-   2. **Size:** `7,074` bytes
+   1. **SHA-256:** `2483F495CCAEE95FB1B8B91D62D8FE02F59750BCC084E71989241D0067153C48`
+   2. **Size:** `7,076` bytes
 7. **`audio/WHITEPAPER-PART_1-BRIEFING.mp3`** — Part I Audio Edition (ERIC neural voice, metadata-stripped MP3)
    1. **SHA-256:** `C3F66C5F48AC8F1FFAF3A271D93A4E9AD805D5B1093206A25848A8448A7697BB`
    2. **Size:** `13,968,993` bytes

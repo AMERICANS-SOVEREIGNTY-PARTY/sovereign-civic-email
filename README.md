@@ -5,7 +5,7 @@
 **Date:** `2026_12_21`
 
 > **Full White Paper (Complete 3-Part Master Package):** [**PART I: EXECUTIVE BRIEFING & ARCHITECTURAL FOUNDATION**](WHITEPAPER-PART_1-BRIEFING.md) | [**PART II: TECHNICAL & OPERATIONAL BLUEPRINT**](WHITEPAPER-PART_2-BLUEPRINT.md) | [**PART III: MODEL ACT OF CONGRESS**](WHITEPAPER-PART_3-MODEL_ACT.md)  
-> **Quick Access:** [**DOWNLOAD MASTER PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**LISTEN TO AUDIO WHITE PAPERS**](https://americans-sovereignty-party.github.io/sovereign-civic-email/) | [**CAST YOUR PUBLIC VOTE (GITHUB DISCUSSIONS)**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions) | [**VERIFY FILE HASHES (`HASHES.md`)**](HASHES.md)
+> **Quick Access:** [**DOWNLOAD MASTER PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**LISTEN TO AUDIO WHITE PAPERS**](https://americans-sovereignty-party.github.io/sovereign-civic-email/) | [**CAST YOUR PUBLIC VOTE (GITHUB DISCUSSIONS)**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions/2) | [**VERIFY FILE HASHES (`HASHES.md`)**](HASHES.md)
 
 ---
 
@@ -66,7 +66,7 @@ Government offices at every level—municipal, city, county, state, and federal�
 Millions of **AMERICANS** reject both legacy parties. **AMERICANS' SOVEREIGNTY PARTY** is not a state-chartered bureaucracy and does not play partisan politics; it is an open grassroots build started directly on **GITHUB** around real-world operational construction—starting with **SOVEREIGN CIVIC EMAIL (S.C.E.)** as proof of work.
 
 1. **Read, Listen, or Download (Complete 3-Part White Paper):** [**PART I: EXECUTIVE BRIEFING**](WHITEPAPER-PART_1-BRIEFING.md) | [**PART II: TECHNICAL BLUEPRINT**](WHITEPAPER-PART_2-BLUEPRINT.md) | [**PART III: MODEL ACT OF CONGRESS**](WHITEPAPER-PART_3-MODEL_ACT.md) | [**MASTER PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**AUDIO PLAYER**](https://americans-sovereignty-party.github.io/sovereign-civic-email/)
-2. **Cast Your Public Vote:** Record your verified, zero-PII vote backing **S.C.E.** in the pinned poll inside [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions) (one vote per verified **GITHUB** account; never enter **SSN**s or driver's license numbers on Stage 1 public polls).
+2. **Cast Your Public Vote:** Record your verified, zero-PII vote backing **S.C.E.** directly on the pinned ballot inside [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions/2) (one vote per verified **GITHUB** account; never enter **SSN**s or driver's license numbers on Stage 1 public polls).
 3. **Discuss & Critique:** Open or join threads in [**GITHUB DISCUSSIONS**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions).
 4. **Spot Gaps & Propose Fixes:** File structured tickets in [**GITHUB ISSUES**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/issues).
 5. **Build & Contribute:** Submit pull requests covering technical specs, Markdown schemas, redaction tools, cryptographic anchoring, and statutory model language.

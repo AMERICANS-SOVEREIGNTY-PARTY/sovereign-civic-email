@@ -3,7 +3,7 @@
 **Published by:** **AMERICANS' SOVEREIGNTY PARTY**  
 **Document:** Part II of III ([*Part I: Executive Briefing*](WHITEPAPER-PART_1-BRIEFING.md) → **Part II: Technical & Operational Blueprint** → [*Part III: Model Act of CONGRESS*](WHITEPAPER-PART_3-MODEL_ACT.md))  
 **Date:** `2026_12_21`  
-**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md)
+**Repository Front Door:** [`SCE-README-PROJECT_OVERVIEW` (README.md)](README.md) | [**Master PDF**](SOVEREIGN_CIVIC_EMAIL-MASTER_WHITEPAPER.pdf) | [**Audio Edition**](https://americans-sovereignty-party.github.io/sovereign-civic-email/) | [**Cast Your Public Vote**](https://github.com/AMERICANS-SOVEREIGNTY-PARTY/sovereign-civic-email/discussions) | [**SHA-256 Manifest (`HASHES.md`)**](HASHES.md)
 
 ---
 
@@ -36,9 +36,11 @@ Storing a central database mapping 300 million plain-text **SOCIAL SECURITY NUMB
 2. **Home Online Verification:** Upload a photo of the **SOCIAL SECURITY CARD** plus a driver's license or passport—**explicitly accepting expired driver's licenses and expired passports** so rural or suspended-license **AMERICANS** are never locked out—paired with a real-time **motion/liveness face check** (never a static photo) and optional live voice check repeating the full legal name.
 3. **Full-Utility Swappable Walk-In Venues:** Standalone terminals operate across swappable low-friction public and private venues (**PUBLIC LIBRARIES**, **UNIVERSITIES**, **DMV**, **USPS** lobbies, local private retail shops eager for foot traffic, or dedicated pop-up booths—**explicitly never courthouses**). Walk-in terminals provide **full ongoing operational utility**—sending inquiries, reading agency replies, executing Day 6 check-ins, and printing court-ready **Markdown (`.md`)** **SENT BOX** receipts at zero cost—not signup alone.
 4. **Permanent Unbreakable Access Recovery:** If a device or password is ever lost, **AMERICANS** re-run the exact same liveness and identity verification check (from home or any swappable walk-in terminal) to restore full, permanent access to their entire historical **SENT BOX** without ever needing a fixed street address.
+5. **Optional Physical Laminated S.C.E. Civic Card:** **AMERICANS** may optionally obtain a laminated wallet card printed strictly with their randomized opaque **S.C.E.** handle and a scannable QR code (**zero SSN, zero legal name, and zero home address** printed on the card) for instant walk-in terminal sign-in and portable civic identification for mobile **AMERICANS**.
 
-### 2.3 Opaque Civic Handle Format
-Each activated inbox receives a non-identifying public handle using a conceptual pattern such as `A-001-AA-0001@[domain]` (production domain assigned strictly upon deployment to prevent pre-launch domain squatting). No legal name, home address, or partial **SSN** ever appears in the public handle.
+### 2.3 Cryptographically Randomized Non-Sequential Opaque Handle Format
+1. **Non-Sequential Anti-Fabrication Format:** Sequential handles (such as `A-001-AA-0001`) are predictable and vulnerable to mass enumeration or spoofing. Every activated **S.C.E.** inbox therefore receives a **cryptographically randomized, non-sequential opaque handle** drawn from high-entropy alphanumeric pools (conceptual example: `SCE-7K9M-2P4X-9Q1W@[domain]`; production domain assigned strictly upon Stage 2 deployment to prevent pre-launch domain squatting).
+2. **Duplicate & Impersonation Alerting:** Because handles are strictly non-sequential and bound 1-to-1 to a salted living-**SSN** deduplication hash, any unauthorized attempt to register a duplicate **SSN** or spoof an existing handle triggers an immediate security alert and reporting workflow for the legitimate holder. No legal name, home address, or partial **SSN** ever appears in the public handle.
 
 ---
 
@@ -48,7 +50,7 @@ Every transmission, open event, agency reply, and Day 6 status writes as a stand
 
 ```yaml
 message_id: "SCE-2026-00000001"
-sender_handle: "A-001-AA-0001@[domain]"
+sender_handle: "SCE-7K9M-2P4X-9Q1W@[domain]"
 agency_identifier: "US-FED-AGENCY-UNIT"
 routing_tree:
   level_1_jurisdiction: "Federal | State | Local"
